@@ -10,7 +10,7 @@
     "@bunvex/persistence": "workspace:*",
     "@bunvex/sandbox": "workspace:*",
     "@bunvex/server": "workspace:*",
-    "mysql2": "^3.24.6",
-    "postgres": "^4.1.1"
+    "mysql2": "^3.26.1",
+    "postgres": "^4.2.0"
   }
 }
