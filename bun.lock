@@ -28,7 +28,7 @@
       },
       "devDependencies": {
         "@tailwindcss/vite": "^4.3.5",
-        "@types/react": "^19.3.0",
+        "@types/react": "^19.3.3",
         "@types/react-dom": "^19.3.0",
         "@vitejs/plugin-react": "^6.3.0",
         "axe-core": "4.14.0",
@@ -69,7 +69,7 @@
         "@tailwindcss/vite": "^4.3.5",
         "@testing-library/dom": "^10.4.2",
         "@testing-library/react": "^16.3.3",
-        "@types/react": "^19.3.0",
+        "@types/react": "^19.3.3",
         "@types/react-dom": "^19.3.0",
         "@vitejs/plugin-react": "^6.3.0",
         "axe-core": "^4.14.0",
@@ -105,7 +105,7 @@
         "@bunvex/testing": "workspace:*",
         "@happy-dom/global-registrator": "^21.0.4",
         "@testing-library/react": "^16.3.3",
-        "@types/react": "^19.3.0",
+        "@types/react": "^19.3.3",
         "cookie": "1.1.1",
         "hash-wasm": "^4.13.0",
         "jose": "^6.2.17",
@@ -153,7 +153,7 @@
         "@bunvex/testing": "workspace:*",
         "@happy-dom/global-registrator": "^21.0.4",
         "@testing-library/react": "^16.3.3",
-        "@types/react": "^19.3.0",
+        "@types/react": "^19.3.3",
         "react": "^19.3.1",
         "react-dom": "^19.3.1",
       },
@@ -245,7 +245,7 @@
       },
       "devDependencies": {
         "@bunvex/cli": "workspace:*",
-        "@types/react": "^19.3.0",
+        "@types/react": "^19.3.3",
         "@types/react-dom": "^19.3.0",
         "@vitejs/plugin-react": "^6.3.0",
         "bunvex-examples-harness": "workspace:*",
@@ -270,7 +270,7 @@
       "devDependencies": {
         "@bunvex/cli": "workspace:*",
         "@types/node": "26.6.6",
-        "@types/react": "^19.3.0",
+        "@types/react": "^19.3.3",
         "@types/react-dom": "^19.3.0",
         "bunvex-examples-harness": "workspace:*",
         "typescript": "^5.9.0",
@@ -291,7 +291,7 @@
       "devDependencies": {
         "@bunvex/cli": "workspace:*",
         "@bunvex/testing": "workspace:*",
-        "@types/react": "^19.3.0",
+        "@types/react": "^19.3.3",
         "@types/react-dom": "^19.3.0",
         "@vitejs/plugin-react": "^6.3.0",
         "bunvex-examples-harness": "workspace:*",
@@ -313,7 +313,7 @@
       },
       "devDependencies": {
         "@bunvex/cli": "workspace:*",
-        "@types/react": "^19.3.0",
+        "@types/react": "^19.3.3",
         "@types/react-dom": "^19.3.0",
         "@vitejs/plugin-react": "^6.3.0",
         "bunvex-examples-harness": "workspace:*",
@@ -333,7 +333,7 @@
       },
       "devDependencies": {
         "@bunvex/cli": "workspace:*",
-        "@types/react": "^19.3.0",
+        "@types/react": "^19.3.3",
         "@types/react-dom": "^19.3.0",
         "@vitejs/plugin-react": "^6.3.0",
         "bunvex-examples-harness": "workspace:*",
@@ -353,7 +353,7 @@
       },
       "devDependencies": {
         "@bunvex/cli": "workspace:*",
-        "@types/react": "^19.3.0",
+        "@types/react": "^19.3.3",
         "@types/react-dom": "^19.3.0",
         "@vitejs/plugin-react": "^6.3.0",
         "bunvex-examples-harness": "workspace:*",
@@ -373,7 +373,7 @@
       },
       "devDependencies": {
         "@bunvex/cli": "workspace:*",
-        "@types/react": "^19.3.0",
+        "@types/react": "^19.3.3",
         "@types/react-dom": "^19.3.0",
         "@vitejs/plugin-react": "^6.3.0",
         "bunvex-examples-harness": "workspace:*",
@@ -393,7 +393,7 @@
       },
       "devDependencies": {
         "@bunvex/cli": "workspace:*",
-        "@types/react": "^19.3.0",
+        "@types/react": "^19.3.3",
         "@types/react-dom": "^19.3.0",
         "@vitejs/plugin-react": "^6.3.0",
         "bunvex-examples-harness": "workspace:*",
@@ -413,7 +413,7 @@
       },
       "devDependencies": {
         "@bunvex/cli": "workspace:*",
-        "@types/react": "^19.3.0",
+        "@types/react": "^19.3.3",
         "@types/react-dom": "^19.3.0",
         "@vitejs/plugin-react": "^6.3.0",
         "bunvex-examples-harness": "workspace:*",
@@ -433,7 +433,7 @@
       },
       "devDependencies": {
         "@bunvex/cli": "workspace:*",
-        "@types/react": "^19.3.0",
+        "@types/react": "^19.3.3",
         "@types/react-dom": "^19.3.0",
         "@vitejs/plugin-react": "^6.3.0",
         "bunvex-examples-harness": "workspace:*",
@@ -453,7 +453,7 @@
       },
       "devDependencies": {
         "@bunvex/cli": "workspace:*",
-        "@types/react": "^19.3.0",
+        "@types/react": "^19.3.3",
         "@types/react-dom": "^19.3.0",
         "@vitejs/plugin-react": "^6.3.0",
         "bunvex-examples-harness": "workspace:*",
@@ -477,7 +477,7 @@
       "devDependencies": {
         "@bunvex/cli": "workspace:*",
         "@types/node": "26.6.6",
-        "@types/react": "^19.3.0",
+        "@types/react": "^19.3.3",
         "@types/react-dom": "^19.3.0",
         "bunvex-examples-harness": "workspace:*",
         "typescript": "^5.9.0",
@@ -499,7 +499,7 @@
       "devDependencies": {
         "@bunvex/cli": "workspace:*",
         "@types/node": "26.6.6",
-        "@types/react": "^19.3.0",
+        "@types/react": "^19.3.3",
         "@types/react-dom": "^19.3.0",
         "bunvex-examples-harness": "workspace:*",
         "typescript": "^5.9.0",
@@ -517,7 +517,7 @@
       },
       "devDependencies": {
         "@bunvex/cli": "workspace:*",
-        "@types/react": "^19.3.0",
+        "@types/react": "^19.3.3",
         "@types/react-dom": "^19.3.0",
         "@vitejs/plugin-react": "^6.3.0",
         "bunvex-examples-harness": "workspace:*",
@@ -537,7 +537,7 @@
       },
       "devDependencies": {
         "@bunvex/cli": "workspace:*",
-        "@types/react": "^19.3.0",
+        "@types/react": "^19.3.3",
         "@types/react-dom": "^19.3.0",
         "@vitejs/plugin-react": "^6.3.0",
         "bunvex-examples-harness": "workspace:*",
@@ -558,7 +558,7 @@
       },
       "devDependencies": {
         "@bunvex/cli": "workspace:*",
-        "@types/react": "^19.3.0",
+        "@types/react": "^19.3.3",
         "@types/react-dom": "^19.3.0",
         "@vitejs/plugin-react": "^6.3.0",
         "bunvex-examples-harness": "workspace:*",
@@ -585,7 +585,7 @@
       },
       "devDependencies": {
         "@bunvex/cli": "workspace:*",
-        "@types/react": "~19.3.0",
+        "@types/react": "~19.3.3",
         "bunvex-examples-harness": "workspace:*",
         "typescript": "~6.0.3",
       },
@@ -604,7 +604,7 @@
       },
       "devDependencies": {
         "@bunvex/cli": "workspace:*",
-        "@types/react": "^19.3.0",
+        "@types/react": "^19.3.3",
         "@types/react-dom": "^19.3.0",
         "@vitejs/plugin-react": "^6.3.0",
         "bunvex-examples-harness": "workspace:*",
@@ -624,7 +624,7 @@
       },
       "devDependencies": {
         "@bunvex/cli": "workspace:*",
-        "@types/react": "^19.3.0",
+        "@types/react": "^19.3.3",
         "@types/react-dom": "^19.3.0",
         "@vitejs/plugin-react": "^6.3.0",
         "bunvex-examples-harness": "workspace:*",
@@ -645,7 +645,7 @@
       },
       "devDependencies": {
         "@bunvex/cli": "workspace:*",
-        "@types/react": "^19.3.0",
+        "@types/react": "^19.3.3",
         "@types/react-dom": "^19.3.0",
         "@vitejs/plugin-react": "^6.3.0",
         "bunvex-examples-harness": "workspace:*",
@@ -665,7 +665,7 @@
       },
       "devDependencies": {
         "@bunvex/cli": "workspace:*",
-        "@types/react": "^19.3.0",
+        "@types/react": "^19.3.3",
         "@types/react-dom": "^19.3.0",
         "@vitejs/plugin-react": "^6.3.0",
         "bunvex-examples-harness": "workspace:*",
@@ -685,7 +685,7 @@
       },
       "devDependencies": {
         "@bunvex/cli": "workspace:*",
-        "@types/react": "^19.3.0",
+        "@types/react": "^19.3.3",
         "@types/react-dom": "^19.3.0",
         "@vitejs/plugin-react": "^6.3.0",
         "bunvex-examples-harness": "workspace:*",
@@ -705,7 +705,7 @@
       },
       "devDependencies": {
         "@bunvex/cli": "workspace:*",
-        "@types/react": "^19.3.0",
+        "@types/react": "^19.3.3",
         "@types/react-dom": "^19.3.0",
         "@vitejs/plugin-react": "^6.3.0",
         "bunvex-examples-harness": "workspace:*",
@@ -728,7 +728,7 @@
       },
       "devDependencies": {
         "@bunvex/cli": "workspace:*",
-        "@types/react": "^19.3.0",
+        "@types/react": "^19.3.3",
         "@types/react-dom": "^19.3.0",
         "@vitejs/plugin-react": "^6.3.0",
         "bunvex-examples-harness": "workspace:*",
@@ -748,7 +748,7 @@
       },
       "devDependencies": {
         "@bunvex/cli": "workspace:*",
-        "@types/react": "^19.3.0",
+        "@types/react": "^19.3.3",
         "@types/react-dom": "^19.3.0",
         "@vitejs/plugin-react": "^6.3.0",
         "bunvex-examples-harness": "workspace:*",
@@ -773,7 +773,7 @@
       },
       "devDependencies": {
         "@bunvex/cli": "workspace:*",
-        "@types/react": "^19.3.0",
+        "@types/react": "^19.3.3",
         "@types/react-dom": "^19.3.0",
         "@vitejs/plugin-react": "^6.3.0",
         "bunvex-examples-harness": "workspace:*",
@@ -806,7 +806,7 @@
       },
       "devDependencies": {
         "@bunvex/cli": "workspace:*",
-        "@types/react": "^19.3.0",
+        "@types/react": "^19.3.3",
         "@types/react-dom": "^19.3.0",
         "@vitejs/plugin-react": "^6.3.0",
         "bunvex-examples-harness": "workspace:*",
@@ -826,7 +826,7 @@
       },
       "devDependencies": {
         "@bunvex/cli": "workspace:*",
-        "@types/react": "^19.3.0",
+        "@types/react": "^19.3.3",
         "@types/react-dom": "^19.3.0",
         "@vitejs/plugin-react": "^6.3.0",
         "bunvex-examples-harness": "workspace:*",
@@ -849,7 +849,7 @@
       },
       "devDependencies": {
         "@bunvex/cli": "workspace:*",
-        "@types/react": "^19.3.0",
+        "@types/react": "^19.3.3",
         "@types/react-dom": "^19.3.0",
         "@vitejs/plugin-react": "^6.3.0",
         "bunvex-examples-harness": "workspace:*",
@@ -870,7 +870,7 @@
       },
       "devDependencies": {
         "@bunvex/cli": "workspace:*",
-        "@types/react": "^19.3.0",
+        "@types/react": "^19.3.3",
         "@types/react-dom": "^19.3.0",
         "@vitejs/plugin-react": "^6.3.0",
         "bunvex-examples-harness": "workspace:*",
@@ -891,7 +891,7 @@
       },
       "devDependencies": {
         "@bunvex/cli": "workspace:*",
-        "@types/react": "^19.3.0",
+        "@types/react": "^19.3.3",
         "@types/react-dom": "^19.3.0",
         "@vitejs/plugin-react": "^6.3.0",
         "bunvex-examples-harness": "workspace:*",
@@ -958,7 +958,7 @@
         "@testing-library/dom": "^10.4.2",
         "@testing-library/react": "^16.3.3",
         "@testing-library/user-event": "^14.6.10",
-        "@types/react": "^19.3.0",
+        "@types/react": "^19.3.3",
         "@types/react-dom": "^19.3.0",
         "@types/topojson-client": "3.1.5",
         "axe-core": "^4.14.0",
@@ -1096,7 +1096,7 @@
         "@bunvex/values": "workspace:*",
       },
       "devDependencies": {
-        "@types/react": "^19.3.0",
+        "@types/react": "^19.3.3",
         "react": "^19.3.1",
       },
       "peerDependencies": {
@@ -1111,7 +1111,7 @@
       },
       "devDependencies": {
         "@auth0/auth0-react": "2.30.0",
-        "@types/react": "^19.3.0",
+        "@types/react": "^19.3.3",
         "react": "^19.3.1",
       },
       "peerDependencies": {
@@ -1126,7 +1126,7 @@
         "@bunvex/react": "workspace:*",
       },
       "devDependencies": {
-        "@types/react": "^19.3.0",
+        "@types/react": "^19.3.3",
         "react": "^19.3.1",
       },
       "peerDependencies": {
@@ -1214,7 +1214,7 @@
         "@tanstack/react-query": "5.104.1",
         "@testing-library/dom": "^10.4.2",
         "@testing-library/react": "^16.3.3",
-        "@types/react": "^19.3.0",
+        "@types/react": "^19.3.3",
         "@types/react-dom": "^19.3.0",
         "axe-core": "4.14.0",
         "convex": "1.46.0",
@@ -1259,7 +1259,7 @@
         "@testing-library/react": "^16.3.3",
         "@testing-library/user-event": "^14.6.10",
         "@types/geojson": "7946.0.16",
-        "@types/react": "^19.3.0",
+        "@types/react": "^19.3.3",
         "@types/react-dom": "^19.3.0",
         "axe-core": "^4.14.0",
         "shadcn": "^4.23.0",
@@ -2220,7 +2220,7 @@
 
     "@types/object-inspect": ["@types/object-inspect@1.13.0", "", {}, "sha512-lwGTVESDDV+XsQ1pH4UifpJ1f7OtXzQ6QBOX2Afq2bM/T3oOt8hF6exJMjjIjtEWeAN2YAo25J7HxWh97CCz9w=="],
 
-    "@types/react": ["@types/react@19.3.0", "", { "dependencies": { "csstype": "^3.2.2" } }, "sha512-N0rFCuH9YoxG9/m61l9MfpJKfmLOVU0em7ipIz6TRgSSkvReLB9vL85GB+yr8Bs5leqpvg96JSwF4ZS1s4viQg=="],
+    "@types/react": ["@types/react@19.3.3", "", { "dependencies": { "csstype": "^3.2.2" } }, "sha512-K8uWpJc4teiuOPdiP1umjeA9rGMgVPiXuoL66fcS1QlwBT1WMqY8PORmub9FadopIs+RCW6siYEs7Lpq+vDlog=="],
 
     "@types/react-dom": ["@types/react-dom@19.3.0", "", { "peerDependencies": { "@types/react": "^19.3.0" } }, "sha512-ZI7bU42mZXXKHn/qNLEw2IrbiINU7X5+vfgdixBHkCNpYWXjKgfQ/P+uyGb5CjOLB9UcnTeg3rylQtV2hym44Q=="],
 
