@@ -384,6 +384,19 @@ describe("the dashboard in a browser", () => {
     }
   });
 
+  // xyflow draws its own colours from a `light` / `dark` class on its container (`forceColorMode` since 13).
+  test("Schema and Topology: the diagram takes the page's theme", async () => {
+    for (const path of ["/schema", "/topology"])
+      for (const colorScheme of ["light", "dark"] as const) {
+        const { page, errors, close } = await open(path, { colorScheme });
+        await page.locator(".react-flow__node").first().waitFor();
+        const classes = await page.locator(".react-flow").first().getAttribute("class");
+        expect([path, colorScheme, classes?.split(" ").includes(colorScheme)]).toEqual([path, colorScheme, true]);
+        expect(errors).toEqual([]);
+        await close();
+      }
+  });
+
   test("Schema: the tables drawn with their references; a table opens with Enter; xyflow stays in its chunk", async () => {
     for (const colorScheme of ["light", "dark"] as const) {
       const { page, errors, external, close } = await open("/schema", { colorScheme });

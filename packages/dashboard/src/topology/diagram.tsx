@@ -565,7 +565,7 @@ function Canvas(props: {
           }}
           onNodeMouseEnter={(_, n) => setHovered(n.id === STORE_ID ? undefined : hoverId(n.id))}
           onNodeMouseLeave={() => setHovered(undefined)}
-          colorMode={dark ? "dark" : "light"}
+          forceColorMode={dark ? "dark" : "light"}
           fitView={mode === "wide"}
           fitViewOptions={{ padding: 0.1, maxZoom: 1 }}
           minZoom={0.2}
