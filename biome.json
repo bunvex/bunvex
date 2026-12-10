@@ -34,6 +34,11 @@
     {
       "includes": ["packages/ui/src/components/map.tsx"],
       "linter": { "enabled": false }
+    },
+    {
+      "includes": ["packages/server/src/vendor/object-inspect.cjs"],
+      "linter": { "enabled": false },
+      "formatter": { "enabled": false }
     }
   ]
 }

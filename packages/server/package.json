@@ -18,9 +18,7 @@
     "@bunvex/core": "workspace:*",
     "@bunvex/file-storage": "workspace:*",
     "@bunvex/protocol": "workspace:*",
-    "@bunvex/values": "workspace:*",
-    "@types/object-inspect": "^1.13.0",
-    "object-inspect": "^1.13.4"
+    "@bunvex/values": "workspace:*"
   },
   "peerDependencies": {
     "@bunvex/persistence": "workspace:^"

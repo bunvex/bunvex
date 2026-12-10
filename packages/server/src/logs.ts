@@ -14,8 +14,8 @@ import { AsyncLocalStorage } from "node:async_hooks";
 import { inspect as nodeInspect } from "node:util";
 import { knob, wallClock } from "@bunvex/core";
 import { withoutLoneSurrogates } from "@bunvex/values";
-import inspect from "object-inspect";
 import { mapStack } from "./stack-map.ts";
+import inspect from "./vendor/object-inspect.cjs";
 
 // Convex's knobs of crates/common/src/knobs.rs (`04e9983` + `0e4f90d`); Convex sends its node executor
 // `MAX_LOG_LINES_NODE_ACTIONS` as `maxLogLines`.
