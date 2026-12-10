@@ -525,7 +525,7 @@ function Diagram({ graph, heading, status }: { graph: SchemaGraph; heading: Reac
               }}
               onNodeClick={(_, n) => n.type === "table" && select(n.id)}
               onPaneClick={() => selected && select(undefined)}
-              colorMode={dark ? "dark" : "light"}
+              forceColorMode={dark ? "dark" : "light"}
               minZoom={0.1}
               maxZoom={2}
               nodesConnectable={false}
