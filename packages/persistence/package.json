@@ -13,7 +13,7 @@
     "@bunvex/core": "workspace:*"
   },
   "peerDependencies": {
-    "mysql2": ">=3",
+    "mysql2": ">=3.26.0",
     "postgres": ">=3.4"
   },
   "peerDependenciesMeta": {
@@ -25,8 +25,8 @@
     }
   },
   "devDependencies": {
-    "mysql2": "^3.24.6",
-    "postgres": "^4.1.1"
+    "mysql2": "^3.26.1",
+    "postgres": "^4.2.0"
   },
   "repository": {
     "type": "git",

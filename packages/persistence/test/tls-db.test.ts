@@ -115,8 +115,22 @@ describe.if(!!TLS_MYSQL_URL)("MySQL", () => {
     await p.close();
   });
 
+  // The first login after a server restart (or a FLUSH PRIVILEGES) is a `caching_sha2_password` full
+  // authentication: without TLS the client fetches the server's RSA key, as Convex's driver does.
+  test("DO_NOT_REQUIRE_SSL logs in when the server has no cached credentials (its RSA key fetched)", async () => {
+    const admin = await mysql.createConnection({ uri: url, allowPublicKeyRetrieval: true });
+    try {
+      await admin.query("flush privileges");
+    } finally {
+      await admin.end();
+    }
+    const p = await MysqlPersistence.open(url, 2, { requireSsl: false });
+    expect(await mysqlEncrypted(p)).toBe(false);
+    await p.close();
+  });
+
   test("a read-only server is refused (Convex's require_leader)", async () => {
-    const admin = await mysql.createConnection(url);
+    const admin = await mysql.createConnection({ uri: url, allowPublicKeyRetrieval: true });
     await admin.query("set global read_only = on");
     try {
       await expect(MysqlPersistence.open(url, 2, { requireSsl: false })).rejects.toThrow(

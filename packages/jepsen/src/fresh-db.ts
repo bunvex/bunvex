@@ -8,9 +8,9 @@ export async function freshDatabase(kind: string, url: string, name: string): Pr
   const fresh = new URL(url);
   fresh.pathname = `/${name}`;
   if (kind === "mysql") {
-    // mysql2, as the driver: Bun.SQL refuses MySQL 8's RSA key exchange without TLS
+    // mysql2, as the driver: Bun.SQL refuses MySQL 8's RSA key exchange without TLS; the key is fetched as the store does (mysql.ts)
     const { createConnection } = await import("mysql2/promise");
-    const conn = await createConnection(url);
+    const conn = await createConnection({ uri: url, allowPublicKeyRetrieval: true });
     try {
       await conn.query(`DROP DATABASE IF EXISTS ${name}`);
       await conn.query(`CREATE DATABASE ${name}`);

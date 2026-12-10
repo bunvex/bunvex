@@ -109,7 +109,7 @@ describe.if(!!MYSQL_URL)("MySQL: a flush whose reconnect times out", () => {
   });
 
   test("is retried by the committer, and acknowledged once the store answers", async () => {
-    const raw = await mysql.createConnection(MYSQL_URL!);
+    const raw = await mysql.createConnection({ uri: MYSQL_URL!, allowPublicKeyRetrieval: true });
     await raw.query(`drop table if exists documents, indexes, leases, read_only, persistence_globals`);
     await raw.end();
     const target = new URL(MYSQL_URL!);

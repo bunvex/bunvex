@@ -49,7 +49,7 @@ describe.if(!!MYSQL_URL)("MySQL in Convex's v5 layout (MYSQL_URL)", () => {
   const open = (documentEncoding: 0 | 1 = 1) => MysqlPersistence.open(MYSQL_URL!, 4, { ...tls(), documentEncoding });
   const engines: Engine[] = [];
   beforeEach(async () => {
-    admin ??= await mysql.createConnection(MYSQL_URL!);
+    admin ??= await mysql.createConnection({ uri: MYSQL_URL!, allowPublicKeyRetrieval: true });
     await drop();
   });
   afterEach(async () => {
