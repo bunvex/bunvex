@@ -247,7 +247,10 @@ test("the API's checks and errors", async () => {
   const { id } = (await create({ url: hook.url, format: "json" })).body;
   expect(await create({ url: hook.url, format: "json" })).toEqual({
     status: 409,
-    body: { code: "LogStreamAlreadyExists", message: "Webhook log stream already exists for this deployment" },
+    body: {
+      code: "LogStreamAlreadyExists",
+      message: "This deployment already has this integration. Delete the existing one first.",
+    },
   });
   expect((await t.req(`update_log_stream/${id}`, { logStreamType: "sentry" })).body).toEqual({
     code: "LogStreamTypeMismatch",
@@ -368,6 +371,12 @@ test("an S3 export's arguments, stored config and status, as Convex's binary ans
       code: "InvalidS3Bucket",
       message: `\`${bucket}\` is not a valid S3 bucket name`,
     });
+  // The region, by its UTF-8 length (Convex 3ab21d1), checked after the bucket.
+  const region = { code: "InvalidS3Region", message: "Region must be between 1 and 63 bytes" };
+  expect(await refused({ region: "" })).toEqual(region);
+  expect(await refused({ region: "r".repeat(64) })).toEqual(region);
+  expect(await refused({ region: "é".repeat(32) })).toEqual(region);
+  expect(await refused({ bucket: "ab", region: "" })).toMatchObject({ code: "InvalidS3Bucket" });
   // Whole tables only.
   const filter = { code: "FieldFiltersUnsupported", message: expect.stringContaining("Select whole tables instead.") };
   expect(

@@ -84,4 +84,16 @@ on 2026-10-28 these touch what bunvex matches:
 - `6f2292f` requires Node.js 22 in the `convex` package, and `62241ac` adds `npx convex plugins install` (CLI);
 - `2605da1`, `a3099d8` and `72057d6` mirror V5 MySQL deployments into a V6 replica (cloud-only, opt-in).
 
+Urgent commits after the reference, triaged on 2026-12-09 (their issues):
+- taken ahead of the bump: `37e42c8` (#1032, `signJwt`'s range error names `expiresInSeconds`), `3ab21d1` (#966,
+  an S3 export's region is 1 to 63 bytes, `InvalidS3Region`; its console links are cloud-only) and `e3b8e26`'s
+  duplicate-integration message (#1085, "This deployment already has this integration. Delete the existing one
+  first."; its other messages are about Glue tables, role exports and the state file, which bunvex does not have);
+- nothing to do: `16ed07f` (#1093) and `227c908` (#991) bump Rust crates bunvex does not use (wasmtime,
+  quinn-proto); `a56a358` (#1043) is Convex's own trace sampling config, where bunvex reads OpenTelemetry's
+  `OTEL_TRACES_SAMPLER`; `e13f954` (#990) reverts Iceberg writes bunvex does not have; `873eca6` (#1110) retries
+  deadlocks only for a caller that passes a retry config, none in the open-source code; `3934f2c` (#1099) fixes
+  qdrant's id tracker when one flush removes and restores a vector, where bunvex's memory part keeps each
+  document's last state (`segmented-vector-index.ts`); `9b9b9b5` (#1111) is a cloud restore's requestor.
+
 STUDY-186's A1–A19 and its owner answers are built ([STUDY-193 §3](../study/STUDY-193-convex-upstream-04d2f3b.md#3-study-186-a1a19-what-is-built)).
