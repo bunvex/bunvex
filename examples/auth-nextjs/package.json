@@ -22,7 +22,7 @@
   },
   "devDependencies": {
     "@bunvex/cli": "workspace:*",
-    "@types/node": "26.6.6",
+    "@types/node": "26.6.11",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "bunvex-examples-harness": "workspace:*",
