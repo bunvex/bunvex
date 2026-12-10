@@ -24,6 +24,12 @@ each licensed under the Apache License, Version 2.0. They were written for bunve
   and @convex-dev/workpool (https://github.com/get-convex/workpool): @bunvex/batch-worker, @bunvex/rate-limiter,
   @bunvex/resend, @bunvex/sharded-counter and @bunvex/workpool.
 
+Third-party material in @bunvex/server:
+
+- object-inspect 1.13.4 (https://github.com/inspect-js/object-inspect), MIT License, Copyright (c) 2013 James
+  Halliday — packages/server/src/vendor/object-inspect.cjs, which renders function log arguments; modified so an
+  object from another JavaScript realm renders as one of the current realm's.
+
 Third-party material bundled with the dashboard (@bunvex/ui, @bunvex/dashboard):
 
 - mapcn (https://github.com/AnmolSaini16/mapcn), MIT License — the map component
