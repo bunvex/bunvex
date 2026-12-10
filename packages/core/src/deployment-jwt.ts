@@ -120,7 +120,7 @@ class DeploymentJwtKey {
     }
     if (has("nbf")) throw invalidRequest("The 'nbf' claim is reserved by the deployment and can't be provided");
     if (request.expiresIn === 0 || request.expiresIn > request.maxLifetime) {
-      throw invalidRequest(`expiresIn must be between 1 second and ${request.maxLifetime} seconds`);
+      throw invalidRequest(`expiresInSeconds must be between 1 second and ${request.maxLifetime} seconds`);
     }
     const issuedAt = Math.floor(nowMs / 1000);
     // The caller's claims in their order, then the three the deployment sets (Convex's map keeps insertion order).

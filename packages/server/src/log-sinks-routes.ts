@@ -18,7 +18,6 @@ import {
   mustGetSink,
   newWebhookSecret,
   patchSink,
-  SINK_TYPE_NAMES,
   type SinkConfig,
   type SinkRow,
   type SinkType,
@@ -180,6 +179,13 @@ function checkBucket(b: string) {
     !RESERVED_BUCKET_PREFIXES.some((p) => b.startsWith(p)) &&
     !RESERVED_BUCKET_SUFFIXES.some((x) => b.endsWith(x));
   if (!valid) throw bad("InvalidS3Bucket", `\`${b}\` is not a valid S3 bucket name`);
+}
+
+// Convex 3ab21d1 (`validate_s3_region`): checked after the bucket, by its UTF-8 length.
+/** A region of 1 to 63 bytes. */
+function checkRegion(r: string) {
+  const n = new TextEncoder().encode(r).length;
+  if (n < 1 || n > 63) throw bad("InvalidS3Region", "Region must be between 1 and 63 bytes");
 }
 
 const INCLUSIONS = ["excl", "excluded", "incl", "included"];
@@ -402,6 +408,7 @@ function createConfig(b: Body): SinkConfig {
     case "s3Export": {
       const a = s3CreateArgs(b);
       checkBucket(a.bucket);
+      checkRegion(a.region);
       // Everything by default, stored as such.
       const selection = a.selection ?? { _other: "included" };
       checkWholeTables(selection);
@@ -638,10 +645,11 @@ export async function logStreamRoute(
       if (typeof type === "string" && API_TYPES.includes(type as SinkType)) {
         const existing = await engine.query((db) => sinkOfType(db, type as SinkType));
         if (existing)
+          // Convex e3b8e26: one message for every type.
           throw new LogSinkError(
             409,
             "LogStreamAlreadyExists",
-            `${SINK_TYPE_NAMES[type as SinkType]} log stream already exists for this deployment`,
+            "This deployment already has this integration. Delete the existing one first.",
           );
       }
       const config = createConfig(b);

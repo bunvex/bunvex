@@ -105,7 +105,7 @@ describe("ctx.auth.signJwt", () => {
     });
     expect(await caught({ expiresInSeconds: 3601 })).toEqual({
       name: "Error",
-      message: "expiresIn must be between 1 second and 3600 seconds",
+      message: "expiresInSeconds must be between 1 second and 3600 seconds",
     });
     expect(await caught({ expiresInSeconds: 0.5 })).toEqual({
       name: "Error",
@@ -122,7 +122,7 @@ describe("ctx.auth.signJwt", () => {
     functions.jwtMaxLifetimeSeconds = 120;
     expect(await functions.runMutation("m:signCaught", { expiresInSeconds: 121 } as never)).toEqual({
       name: "Error",
-      message: "expiresIn must be between 1 second and 120 seconds",
+      message: "expiresInSeconds must be between 1 second and 120 seconds",
     });
   });
 });

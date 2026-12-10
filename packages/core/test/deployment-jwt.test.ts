@@ -150,7 +150,10 @@ describe("refusals, in Convex's order", () => {
   });
 
   test("the lifetime: 1 second to the maximum", () => {
-    const outOfRange = { code: "InvalidJwtRequest", message: "expiresIn must be between 1 second and 3600 seconds" };
+    const outOfRange = {
+      code: "InvalidJwtRequest",
+      message: "expiresInSeconds must be between 1 second and 3600 seconds",
+    };
     expect(mint({}, 0)).toEqual(outOfRange);
     expect(mint({}, 3601)).toEqual(outOfRange);
     expect(mint({}, 1)).toBeNull();
