@@ -7,7 +7,7 @@ import mysql from "mysql2/promise";
 const tls = () => ({ requireSsl: !process.env.DO_NOT_REQUIRE_SSL, caFile: process.env.MYSQL_CA_FILE || undefined });
 
 const raw = async <T>(f: (c: mysql.Connection) => Promise<T>) => {
-  const c = await mysql.createConnection(process.env.MYSQL_URL!);
+  const c = await mysql.createConnection({ uri: process.env.MYSQL_URL!, allowPublicKeyRetrieval: true });
   try {
     return await f(c);
   } finally {

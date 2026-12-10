@@ -275,6 +275,12 @@ async function pools(url: string, opts: MysqlReaderOptions) {
       // passes it), down to none kept, as Convex's pool minimum of 0.
       ...(opts.idleMs ? { idleTimeout: opts.idleMs, maxIdle: 0 } : {}),
       multipleStatements: false,
+      // Without TLS (DO_NOT_REQUIRE_SSL), `caching_sha2_password` (MySQL 8's default) and `sha256_password` send the
+      // password RSA-encrypted under the server's public key, which the client asks the server for, as Convex's
+      // driver does (mysql_async 0.37.1, src/conn/mod.rs `continue_caching_sha2_password_auth`, its 0x02 request).
+      // mysql2 refuses that since 3.26.0 unless allowed: the first login after a server restart failed. Over TLS
+      // the password travels inside the encrypted channel and this changes nothing.
+      allowPublicKeyRetrieval: true,
       // BIGINT columns (timestamps: nanoseconds, above 2^53) come back exact, as decimal strings.
       supportBigNumbers: true,
       bigNumberStrings: true,
