@@ -11,7 +11,7 @@ import * as core from "@bunvex/core";
 import * as identity from "@bunvex/identity";
 import * as protocol from "@bunvex/protocol";
 import * as values from "@bunvex/values";
-import { ExecutorFailure, isError } from "./errors.ts";
+import { appStack, ExecutorFailure, isError } from "./errors.ts";
 
 type ErrorClass = abstract new (...args: never[]) => Error;
 
@@ -133,8 +133,11 @@ function unfield(f: Field): unknown {
   throw new TypeError(`an unknown field tag ${String(tag)}`);
 }
 
-/** Its own fields, the non-enumerable `message` and `stack` included; a registered symbol by its key. */
-function fieldsOf(e: Error, depth: number): [Field, Field, boolean][] {
+/**
+ * Its own fields, the non-enumerable `message` and `stack` included; a registered symbol by its key. `app`: an app's
+ * error, whose stack crosses as the app's `Error.prepareStackTrace` formats it (`appStack`), whichever side wrote it.
+ */
+function fieldsOf(e: Error, depth: number, app = false): [Field, Field, boolean][] {
   const out: [Field, Field, boolean][] = [];
   for (const key of Reflect.ownKeys(e)) {
     let k: Field;
@@ -146,7 +149,8 @@ function fieldsOf(e: Error, depth: number): [Field, Field, boolean][] {
     }
     const d = Object.getOwnPropertyDescriptor(e, key);
     if (!d || !("value" in d)) continue;
-    out.push([k, field(d.value, depth), d.enumerable === true]);
+    const v = app && key === "stack" && typeof d.value === "string" ? appStack(e) : d.value;
+    out.push([k, field(v, depth), d.enumerable === true]);
   }
   if (transient?.(e)) out.push([{ $s: TRANSIENT_KEY }, true, false]);
   return out;
@@ -163,7 +167,7 @@ function wire(e: unknown, depth: number): WireError {
     cls: typeof cls === "string" ? cls : "Error",
     name: String(e.name),
     server: e instanceof Error,
-    fields: fieldsOf(e, depth),
+    fields: fieldsOf(e, depth, true),
   };
 }
 

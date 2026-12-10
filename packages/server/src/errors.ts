@@ -212,6 +212,25 @@ export function stackAfterMessage(e: Error): string {
   return at >= 0 && !stack.slice(0, at).includes("\n") ? stack.slice(at + 2 + e.message.length) : stack;
 }
 
+/** A frame of a pushed module, still under its `bunvex:/` URL: a stack no `Error.prepareStackTrace` formatted. */
+const UNMAPPED_APP_FRAME = /^\s+at (?:.* \()?bunvex:\//m;
+
+/**
+ * An error's stack as the app's `Error.prepareStackTrace` formats it (`app-errors.ts`: the pushed modules' frames,
+ * mapped to their sources, and no others). Bun skips that hook for an error whose stack the GC writes after the
+ * JIT recompiled its code (oven-sh/bun#50358): such a stack is the runtime's own text, the app's frames under their
+ * `bunvex:/` URLs and the server's kept. Where an error leaves its call, that text is formatted as the hook would
+ * have; a formatted stack, or one with no frame of the app's, is returned as it is.
+ */
+export function appStack(e: Error): string {
+  const stack = String(e.stack ?? "");
+  if (!UNMAPPED_APP_FRAME.test(stack)) return stack;
+  return mapStack(stackAfterMessage(e))
+    .split("\n")
+    .filter((l) => /^\s+at /.test(l))
+    .join("\n");
+}
+
 function uncaughtLine(name: string | undefined, message: string | undefined): string {
   // A failed nested call rejects with the callee's display, already `Uncaught <Name>: …`; as Convex's
   // `format_uncaught_error` since b352fab (crates/isolate/src/helpers.rs), each level does not add another.
