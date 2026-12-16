@@ -41,9 +41,9 @@
     "@tanstack/react-query-devtools": "^5.104.0",
     "@tanstack/react-router": "^1.171.0",
     "@tanstack/react-router-devtools": "^1.167.5",
-    "@xyflow/react": "13.0.2",
-    "elkjs": "0.12.1",
-    "lucide-react": "^1.72.0",
+    "@xyflow/react": "13.1.0",
+    "elkjs": "0.12.2",
+    "lucide-react": "^1.91.0",
     "topojson-client": "3.1.0",
     "world-atlas": "2.0.2"
   }
