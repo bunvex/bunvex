@@ -26,6 +26,6 @@
     "bunvex-examples-harness": "workspace:*",
     "jose": "6.3.0",
     "typescript": "^5.9.0",
-    "vite": "^8.4.1"
+    "vite": "^8.4.2"
   }
 }
