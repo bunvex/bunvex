@@ -105,7 +105,7 @@
     "@bunvex/testing": "workspace:*",
     "cookie": "1.1.1",
     "jose": "^6.3.0",
-    "next": "16.5.1"
+    "next": "16.5.3"
   },
   "repository": {
     "type": "git",
