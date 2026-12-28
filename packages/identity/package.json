@@ -13,7 +13,7 @@
     "directory": "packages/identity"
   },
   "dependencies": {
-    "jose": "^6.3.0",
+    "jose": "^6.3.1",
     "@bunvex/values": "workspace:*"
   },
   "publishConfig": {
