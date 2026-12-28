@@ -13,6 +13,6 @@
   },
   "devDependencies": {
     "@bunvex/cli": "workspace:*",
-    "playwright-core": "1.66.0"
+    "playwright-core": "1.66.1"
   }
 }
