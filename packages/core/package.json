@@ -16,7 +16,7 @@
   },
   "dependencies": {
     "@bunvex/values": "workspace:*",
-    "sorted-btree": "^2.1.0",
+    "sorted-btree": "^2.2.0",
     "@bunvex/search": "workspace:*"
   },
   "repository": {
